@@ -1,1 +1,1 @@
-# -Holerite-simplificado-em-terminal
+# Holerite-simplificado-em-terminal
