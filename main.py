@@ -21,9 +21,9 @@ print(f"Seja muito bem vindo {name}! vamos pedir algumas informações a seguir:
 slBruto = float(input("Digite o valor do seu salario bruto:"))
 hrsExtra = float(input("Digite em horas, quantas horas foram feitas esse mês"))
 
-if  slBruto <=0 or hrsExtra <=0:
+if  slBruto <=0 or hrsExtra <0:
     print("Você digiitou um valor não valido")
-else:      
+    exit()
 
     try:
         dependentes = int(input("""
@@ -64,8 +64,7 @@ else:
 
 
 valorHora = (slBruto/160)
-horaExtra = valorHora * hrsExtra
-
+horaExtra = (valorHora * hrsExtra) * 1.5
 slLiquido = (horaExtra + slDeconto) - slDesconto_dependente
 
 print(f"""
